@@ -1,0 +1,3 @@
+country,iso2,forecast_issue,period_hours,highly_likely,likely
+Thailand,TH,2026-11-30T06:32:00.787562Z,24,TRUE,TRUE
+Thailand,TH,2026-11-30T06:32:00.787562Z,24,FALSE,TRUE
